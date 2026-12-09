@@ -16,6 +16,10 @@ Rural households may experience irregular drinking-water supply, difficulty acce
 - IQR-based outlier detection
 - Village-wise grouping and summary
 
+## Live dashboard
+
+Open the deployed AQUAVILLAGE dashboard: https://dav-mini-project-hk96bub2cl9izgsffgpxji.streamlit.app/
+
 ## Run locally
 ```bash
 python -m pip install -r requirements.txt
